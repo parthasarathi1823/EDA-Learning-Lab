@@ -85,3 +85,21 @@ This is an actively evolving learning repository. Topics, practical implementati
 ---
 
 **The objective:** Develop the ability to think like a Machine Learning Engineer when working with data, while building the habits of a disciplined software developer.
+
+## Repository Structure
+
+The repository is organized into the following learning areas:
+
+- Data Understanding
+- Data Inspection and Interrogation
+- Statistical Analysis
+- Distribution Analysis
+- Outlier Investigation
+- Data Visualization
+- Feature Relationships
+- ML-Oriented EDA
+- Practical Projects
+- Git and GitHub Workflows
+
+Each learning area will contain theoretical notes,
+practical implementations, experiments, and observations.
